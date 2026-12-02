@@ -86,6 +86,7 @@ Awesome Spatial Data is a curated list of open, scientific and commercial spatia
 - [UNEP](http://geodata.grid.unep.ch/) - United Nations Environment Programme.
 - [NEO](https://neo.sci.gsfc.nasa.gov/) - NASA Earth Observation.
 - [ESA LandCover](https://cds.climate.copernicus.eu/cdsapp#!/dataset/satellite-land-cover) - Land cover classification derived from sattelite observations.
+- [TossMap](https://tossmap.com/data/) - Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/ (CC BY 4.0). Full set is paid; agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt. Provider: Omni Development Partners (TossMap), 2026.
 
 ## Maritime Data
 
