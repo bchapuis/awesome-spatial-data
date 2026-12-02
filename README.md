@@ -118,6 +118,7 @@ Awesome Spatial Data is a curated list of open, scientific and commercial spatia
 - [USGS.GOV](https://www.usgs.gov/) - Timely, relevant, and useful information about the Earth and its processes.
 - [INSPIRE](http://inspire-geoportal.ec.europa.eu/) - Enhancing access to European spatial data.
 - [HDX](https://data.humdata.org/) - The Humanitarian Data Exchange.
+- [GeoRutter](https://georutter.org/) - Free directory of geospatial and territorial data sources by country and topic, with access guides and a public JSON API.
 
 ## Infrastructure Data
 
